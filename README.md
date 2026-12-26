@@ -1,5 +1,7 @@
 machine learning engineer in boston. curious by default. i question things, run the experiment, then build the thing.
 
+i like learning new things. i love reading, and i like figuring out how the world around me works.
+
 check out [my site](https://nikhilmane.com), [twitter](https://x.com/n1khilmane), or [linkedin](https://www.linkedin.com/in/mane-nikhil/)
 
 ## products
