@@ -12,3 +12,5 @@ check out [my site](https://nikhilmane.com), [twitter](https://x.com/n1khilmane)
 ## readings
 
 - **[harness engineering](https://arxiv.org/abs/2609.00006)** — a source-code teardown of eleven coding agents, claude code and codex cli included. none of them use an agent framework or vector embeddings to find code
+
+## [writings](https://github.com/n1khilmane/n1khilmane/tree/main/writings)
